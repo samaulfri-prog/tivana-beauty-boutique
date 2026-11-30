@@ -32,11 +32,11 @@ export function Testimonials() {
     <section className="container-tivana py-20 lg:py-28">
       <div className="grid lg:grid-cols-2 gap-12 items-center">
         <div dir="rtl" lang="ar-MA" className="text-right">
-          <p className="text-xs tracking-[0.2em] text-primary/70">شنو قالو على Tivana</p>
-          <h2 className="mt-3 font-display text-4xl md:text-5xl tracking-tight text-balance">
-            تجارب زبوناتنا مع <span className="italic font-serif text-primary">Tivana</span>
+          <p className="font-arabic text-xs text-primary/70">شنو قالو على Tivana</p>
+          <h2 className="mt-3 font-arabic text-4xl md:text-5xl text-balance">
+            تجارب زبوناتنا مع <span className="font-display italic font-serif text-primary">Tivana</span>
           </h2>
-          <p className="mt-5 text-muted-foreground max-w-md leading-relaxed">
+          <p className="mt-5 font-arabic text-lg text-muted-foreground max-w-md leading-relaxed">
             زبوناتنا كيشاركو معاكم تجربتهم مع منتجات العناية ديال Tivana.
           </p>
           <div className="mt-8 flex gap-3">
@@ -58,13 +58,13 @@ export function Testimonials() {
         </div>
         <div className="relative rounded-3xl bg-secondary p-8 md:p-12 min-h-[320px]">
           <Quote className="h-10 w-10 text-primary/40" />
-          <p dir="rtl" lang="ar-MA" className="mt-6 font-display text-2xl md:text-3xl leading-snug text-primary text-balance text-right">
+          <p dir="rtl" lang="ar-MA" className="mt-6 font-arabic text-2xl md:text-3xl leading-snug text-primary text-balance text-right">
             «&nbsp;{r.quote}&nbsp;»
           </p>
           <div className="mt-8 flex items-center justify-between">
             <div dir="rtl" lang="ar-MA" className="text-right">
-              <p className="font-medium">{r.name}</p>
-              <p className="text-xs text-primary/70">{r.city}</p>
+              <p className="font-arabic font-medium">{r.name}</p>
+              <p className="font-arabic text-xs text-primary/70">{r.city}</p>
             </div>
             <div className="flex gap-0.5">
               {Array.from({ length: r.rating }).map((_, s) => (

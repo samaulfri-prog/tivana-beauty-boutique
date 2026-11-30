@@ -60,11 +60,11 @@ export function WhyChoose() {
                     key={cert.label}
                     className="group flex flex-col items-center gap-3"
                   >
-                    <div className="relative h-20 w-32 md:h-24 md:w-40 grid place-items-center">
+                    <div className="relative h-20 w-32 md:h-24 md:w-40 grid place-items-center bg-transparent">
                       <img
                         src={cert.src}
                         alt={cert.alt}
-                        className="max-h-full max-w-full object-contain"
+                        className="max-h-full max-w-full object-contain object-center"
                         loading="lazy"
                       />
                     </div>
