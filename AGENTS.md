@@ -8,3 +8,5 @@
 > Commits you push to the connected branch sync back to Lovable and show up in
 > the editor, so keep the branch in a working state.
 <!-- LOVABLE:END -->
+
+The MCP server uses Cloud Auth OAuth while its product-catalogue tools remain static and read-only, so assistants must sign in without changing public storefront access.
